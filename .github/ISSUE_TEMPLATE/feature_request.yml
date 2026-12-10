@@ -1,0 +1,48 @@
+name: Feature Request
+description: Request something from that feature
+title: "Feature: "
+labels: ["bug", "triage"]
+
+assignees:
+- {your-github-username}
+body:
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Details
+      description: What is your name?
+      placeholder: ex. Sertha Taweewattana
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report!
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Type of request?
+      description: Select the type of your request
+      options:
+        - New Feature
+        - Improvement
+        - Help
+      default: 0
+  - type: dropdown
+    id: os
+    attributes:
+      label: What is the OS which you want to suggest?
+      multiple: true
+      options:
+        - Windows
+        - iOS
+        - Linux
+  - type: textarea
+    id: suggestion-detail
+    attributes:
+      label: What are the details of your suggestion?
+      description: Explain what do you want
+      placeholder: Provide us your request, e.g. feature details
+      value: "Feature details!"
+    validations:
+      required: false
